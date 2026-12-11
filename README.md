@@ -1,4 +1,4 @@
-# Plugins-Zai
+# Plugins-Zai  |  https://chat.z.ai/
 Collection of Plugins
 
 Note: these are Private Collection of Plugings 
