@@ -10,7 +10,10 @@ How Too Use
 ---
 cartoon-3d-short 
 The Original Plugin is from https://github.com/mromidev/claude-animated-shorts
-Recoded into a Copy Paste Online Variant by Z.ai Code
+
+Recoded into a Copy Paste Online Variant
+
+Dowload the files, Put in the references and templates you need, Zip it, and give it too Z.ai 
 
 1. Dowload the File/ Plugin you Need
 2. Paste it into Z.ai
